@@ -10,10 +10,15 @@ No internet, no API keys, no data leaves the machine. Models run through
 
 Use it from a **web page on localhost** or from the terminal menu.
 
-<!-- Add a short demo GIF here: docs/demo.gif -->
+## Screenshots
+
+**Terminal Screenshot**
 ![alt text](docs/image.png)
+**UI Screenshot 1**
 ![alt text](docs/ui-ask.png) 
+**UI Screenshot 2**
 ![alt text](docs/ui-quiz-results.png) 
+
 ## Features
 
 - **Grounded answers.** Answers come only from your notes, with the supporting
