@@ -1,0 +1,32 @@
+# Keep the web UI on this computer only, and send no usage statistics.
+[server]
+address = "localhost"
+port = 8501
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+# Clean, neutral theme
+[theme]
+base = "light"
+primaryColor = "#111827"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f7f7f8"
+textColor = "#111827"
+borderColor = "#e5e7eb"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+baseFontSize = 15
+font = "sans-serif"
+headingFontWeights = [650, 600, 600, 600, 600, 600]
+linkColor = "#111827"
+
+[theme.sidebar]
+backgroundColor = "#fafafa"
+secondaryBackgroundColor = "#ffffff"
