@@ -1,0 +1,24 @@
+REST API Notes
+
+REST stands for Representational State Transfer. It is an architectural style for designing networked applications. A REST API exposes resources using URLs, and clients interact with them using standard HTTP methods.
+
+HTTP Methods
+
+GET retrieves data from the server and does not modify it. GET requests are safe and idempotent.
+POST creates a new resource on the server. POST is not idempotent, so sending the same request twice can create two resources.
+PUT replaces an existing resource completely. PUT is idempotent.
+PATCH updates only part of an existing resource.
+DELETE removes a resource. DELETE is idempotent.
+
+Status Codes
+
+200 means OK, the request succeeded.
+201 means Created, a new resource was created successfully.
+400 means Bad Request, the client sent invalid data.
+401 means Unauthorized, authentication is missing or invalid.
+404 means Not Found, the resource does not exist.
+500 means Internal Server Error, something failed on the server.
+
+Course Example
+
+In our course example, the API rate limit is 100 requests per minute per user. If the limit is crossed, the server returns status code 429 Too Many Requests.

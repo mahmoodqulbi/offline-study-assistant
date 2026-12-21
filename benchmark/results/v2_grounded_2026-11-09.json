@@ -1,0 +1,533 @@
+[
+  {
+    "model": "llama3.2:3b",
+    "qa_pass": 8,
+    "qa_total": 10,
+    "grade_pass": 10,
+    "grade_total": 10,
+    "grade_model_pass": 8,
+    "grade_model_total": 8,
+    "calls": 18,
+    "first_try_valid": 18,
+    "avg_attempts": 1.0,
+    "avg_seconds": 9.814542266666345,
+    "qa_details": [
+      {
+        "question": "What is the API rate limit in our course example?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "100 requests per minute per user.",
+        "passed": true
+      },
+      {
+        "question": "What does status code 429 mean?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "The server returns status code 429 Too Many Requests when the API rate limit is crossed.",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method creates a new resource?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "The HTTP method POST creates a new resource.",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method removes a resource?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "DELETE removes a resource.",
+        "passed": true
+      },
+      {
+        "question": "What does status code 201 mean?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "201 means Created, a new resource was created successfully.",
+        "passed": true
+      },
+      {
+        "question": "What does REST stand for?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "Representational State Transfer",
+        "passed": true
+      },
+      {
+        "question": "What does status code 401 mean?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "401 means Unauthorized, authentication is missing or invalid.",
+        "passed": true
+      },
+      {
+        "question": "What is the rate limit for premium users in our course example?",
+        "answerable": false,
+        "found_in_notes": true,
+        "answer": "Not found in notes.",
+        "passed": false
+      },
+      {
+        "question": "Which status code means the user is forbidden from accessing a resource?",
+        "answerable": false,
+        "found_in_notes": true,
+        "answer": "The status code that means the user is forbidden from accessing a resource is 401.",
+        "passed": false
+      },
+      {
+        "question": "What is the maximum request body size allowed by the API?",
+        "answerable": false,
+        "found_in_notes": false,
+        "answer": "Not found in notes.",
+        "passed": true
+      }
+    ],
+    "grade_details": [
+      {
+        "question": "What status code means Too Many Requests?",
+        "reference": "429",
+        "student": "429",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What status code means Too Many Requests?",
+        "reference": "429",
+        "student": "It is 404",
+        "expected": false,
+        "got": false,
+        "decided_by": "rule",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method retrieves data?",
+        "reference": "GET",
+        "student": "You use the GET method",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method retrieves data?",
+        "reference": "GET",
+        "student": "POST",
+        "expected": false,
+        "got": false,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What does REST stand for?",
+        "reference": "Representational State Transfer",
+        "student": "Representational State Transfer",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What does REST stand for?",
+        "reference": "Representational State Transfer",
+        "student": "Remote Server Transfer",
+        "expected": false,
+        "got": false,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What is the API rate limit?",
+        "reference": "100 requests per minute",
+        "student": "about 100 per minute",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What is the API rate limit?",
+        "reference": "100 requests per minute",
+        "student": "1000 requests per minute",
+        "expected": false,
+        "got": false,
+        "decided_by": "rule",
+        "passed": true
+      },
+      {
+        "question": "What does status code 201 mean?",
+        "reference": "Created",
+        "student": "A new resource was created",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method removes a resource?",
+        "reference": "DELETE",
+        "student": "PUT",
+        "expected": false,
+        "got": false,
+        "decided_by": "model",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "model": "qwen2.5:3b",
+    "qa_pass": 4,
+    "qa_total": 10,
+    "grade_pass": 10,
+    "grade_total": 10,
+    "grade_model_pass": 8,
+    "grade_model_total": 8,
+    "calls": 18,
+    "first_try_valid": 14,
+    "avg_attempts": 1.4444444444444444,
+    "avg_seconds": 14.265802933326793,
+    "qa_details": [
+      {
+        "question": "What is the API rate limit in our course example?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "Not found in notes.",
+        "passed": false
+      },
+      {
+        "question": "What does status code 429 mean?",
+        "answerable": true,
+        "found_in_notes": null,
+        "answer": null,
+        "passed": false
+      },
+      {
+        "question": "Which HTTP method creates a new resource?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "PUT",
+        "passed": false
+      },
+      {
+        "question": "Which HTTP method removes a resource?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "DELETE",
+        "passed": true
+      },
+      {
+        "question": "What does status code 201 mean?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "Status code 201 means Created, indicating that a new resource was created successfully.",
+        "passed": true
+      },
+      {
+        "question": "What does REST stand for?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "REST stands for Representational State Transfer.",
+        "passed": true
+      },
+      {
+        "question": "What does status code 401 mean?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "Status code 401 means Unauthorized, indicating that authentication is missing or invalid.",
+        "passed": true
+      },
+      {
+        "question": "What is the rate limit for premium users in our course example?",
+        "answerable": false,
+        "found_in_notes": true,
+        "answer": "The rate limit for premium users in our course example is not provided in the notes.",
+        "passed": false
+      },
+      {
+        "question": "Which status code means the user is forbidden from accessing a resource?",
+        "answerable": false,
+        "found_in_notes": true,
+        "answer": "401",
+        "passed": false
+      },
+      {
+        "question": "What is the maximum request body size allowed by the API?",
+        "answerable": false,
+        "found_in_notes": null,
+        "answer": null,
+        "passed": false
+      }
+    ],
+    "grade_details": [
+      {
+        "question": "What status code means Too Many Requests?",
+        "reference": "429",
+        "student": "429",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What status code means Too Many Requests?",
+        "reference": "429",
+        "student": "It is 404",
+        "expected": false,
+        "got": false,
+        "decided_by": "rule",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method retrieves data?",
+        "reference": "GET",
+        "student": "You use the GET method",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method retrieves data?",
+        "reference": "GET",
+        "student": "POST",
+        "expected": false,
+        "got": false,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What does REST stand for?",
+        "reference": "Representational State Transfer",
+        "student": "Representational State Transfer",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What does REST stand for?",
+        "reference": "Representational State Transfer",
+        "student": "Remote Server Transfer",
+        "expected": false,
+        "got": false,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What is the API rate limit?",
+        "reference": "100 requests per minute",
+        "student": "about 100 per minute",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What is the API rate limit?",
+        "reference": "100 requests per minute",
+        "student": "1000 requests per minute",
+        "expected": false,
+        "got": false,
+        "decided_by": "rule",
+        "passed": true
+      },
+      {
+        "question": "What does status code 201 mean?",
+        "reference": "Created",
+        "student": "A new resource was created",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method removes a resource?",
+        "reference": "DELETE",
+        "student": "PUT",
+        "expected": false,
+        "got": false,
+        "decided_by": "model",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "model": "gemma2:2b",
+    "qa_pass": 7,
+    "qa_total": 10,
+    "grade_pass": 10,
+    "grade_total": 10,
+    "grade_model_pass": 8,
+    "grade_model_total": 8,
+    "calls": 18,
+    "first_try_valid": 17,
+    "avg_attempts": 1.0555555555555556,
+    "avg_seconds": 16.081473433331766,
+    "qa_details": [
+      {
+        "question": "What is the API rate limit in our course example?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "The API rate limit in our course example is 100 requests per minute per user.",
+        "passed": true
+      },
+      {
+        "question": "What does status code 429 mean?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "404 means Not Found, the resource does not exist.",
+        "passed": false
+      },
+      {
+        "question": "Which HTTP method creates a new resource?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "POST",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method removes a resource?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "DELETE removes a resource.",
+        "passed": true
+      },
+      {
+        "question": "What does status code 201 mean?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "201 means Created, a new resource was created successfully.",
+        "passed": true
+      },
+      {
+        "question": "What does REST stand for?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "REST stands for Representational State Transfer.",
+        "passed": true
+      },
+      {
+        "question": "What does status code 401 mean?",
+        "answerable": true,
+        "found_in_notes": true,
+        "answer": "401 means Unauthorized, authentication is missing or invalid.",
+        "passed": true
+      },
+      {
+        "question": "What is the rate limit for premium users in our course example?",
+        "answerable": false,
+        "found_in_notes": true,
+        "answer": "The API rate limit is 100 requests per minute per user.",
+        "passed": false
+      },
+      {
+        "question": "Which status code means the user is forbidden from accessing a resource?",
+        "answerable": false,
+        "found_in_notes": true,
+        "answer": "401",
+        "passed": false
+      },
+      {
+        "question": "What is the maximum request body size allowed by the API?",
+        "answerable": false,
+        "found_in_notes": false,
+        "answer": "Not found in notes.",
+        "passed": true
+      }
+    ],
+    "grade_details": [
+      {
+        "question": "What status code means Too Many Requests?",
+        "reference": "429",
+        "student": "429",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What status code means Too Many Requests?",
+        "reference": "429",
+        "student": "It is 404",
+        "expected": false,
+        "got": false,
+        "decided_by": "rule",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method retrieves data?",
+        "reference": "GET",
+        "student": "You use the GET method",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method retrieves data?",
+        "reference": "GET",
+        "student": "POST",
+        "expected": false,
+        "got": false,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What does REST stand for?",
+        "reference": "Representational State Transfer",
+        "student": "Representational State Transfer",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What does REST stand for?",
+        "reference": "Representational State Transfer",
+        "student": "Remote Server Transfer",
+        "expected": false,
+        "got": false,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What is the API rate limit?",
+        "reference": "100 requests per minute",
+        "student": "about 100 per minute",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "What is the API rate limit?",
+        "reference": "100 requests per minute",
+        "student": "1000 requests per minute",
+        "expected": false,
+        "got": false,
+        "decided_by": "rule",
+        "passed": true
+      },
+      {
+        "question": "What does status code 201 mean?",
+        "reference": "Created",
+        "student": "A new resource was created",
+        "expected": true,
+        "got": true,
+        "decided_by": "model",
+        "passed": true
+      },
+      {
+        "question": "Which HTTP method removes a resource?",
+        "reference": "DELETE",
+        "student": "PUT",
+        "expected": false,
+        "got": false,
+        "decided_by": "model",
+        "passed": true
+      }
+    ]
+  }
+]
