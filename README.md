@@ -8,9 +8,12 @@ open-source models on the same tasks.
 No internet, no API keys, no data leaves the machine. Models run through
 [Ollama](https://ollama.com).
 
-<!-- Add a short demo GIF here: docs/demo.gif -->
-![alt text](image.png)
+Use it from a **web page on localhost** or from the terminal menu.
 
+<!-- Add a short demo GIF here: docs/demo.gif -->
+![alt text](docs/image.png)
+![alt text](docs/ui-ask.png) 
+![alt text](docs/ui-quiz-results.png) 
 ## Features
 
 - **Grounded answers.** Answers come only from your notes, with the supporting
@@ -24,6 +27,8 @@ No internet, no API keys, no data leaves the machine. Models run through
 - **Quiz mode.** Generates questions from your notes, grades your answers, and
   ends with a "To revise" list. Yes/no questions are rejected, and a number
   guard stops "1000" being accepted for "100".
+- **Web interface.** A Streamlit page with Ask and Quiz tabs, a model picker,
+  and note upload. It listens on localhost only and sends no usage statistics.
 - **Model benchmark.** Q&A (with trap questions), grading and question
   generation across several models, with accuracy, reliability and speed.
 
@@ -57,7 +62,8 @@ No internet, no API keys, no data leaves the machine. Models run through
 | `study_assistant/llm.py` | The single Ollama call with validation and retry |
 | `study_assistant/qa.py` | Grounded question answering |
 | `study_assistant/quiz.py` | Question generation and grading |
-| `study_assistant/cli.py` | Menu program |
+| `study_assistant/cli.py` | Terminal menu program |
+| `app.py` | Streamlit web interface (same modules as the CLI) |
 | `benchmark/run.py` | Model comparison |
 
 ## Quick start
@@ -74,11 +80,15 @@ venv\Scripts\activate          # Windows
 # source venv/bin/activate     # macOS / Linux
 pip install -r requirements.txt
 
-python -m study_assistant
+streamlit run app.py           # web interface, opens http://localhost:8501
+python -m study_assistant      # or the terminal menu
 ```
 
 On a fresh clone the app uses the demo notes in `sample_notes/`. Put your own
 `.txt` or `.md` files in `notes/` (subfolders are fine) and they are used instead.
+
+In the web interface you can also upload `.txt`/`.md` files from the sidebar;
+they are saved into `notes/`. Use **Reload notes** after editing files by hand.
 
 ```bash
 python -m study_assistant --model gemma2:2b        # another model
@@ -110,8 +120,9 @@ admitting it was missing.
 
 ## Tests
 
-The tests replace Ollama with canned replies, so they run in under a second
-without any model.
+The tests replace Ollama with canned replies, so they run in a few seconds
+without any model. They also drive the Streamlit page headlessly (Ask and a
+full Quiz round).
 
 ```bash
 pip install -r requirements-dev.txt
@@ -131,7 +142,6 @@ pytest
 
 - PDF and Word import
 - Embedding search (e.g. `nomic-embed-text` through Ollama)
-- Simple web interface (Streamlit)
 - Larger benchmark with more subjects
 
 ## Project history
